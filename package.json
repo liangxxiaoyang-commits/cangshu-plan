@@ -1,0 +1,51 @@
+{
+  "name": "cangshu-plan",
+  "version": "0.1.0",
+  "private": true,
+  "description": "仓鼠计划 - 跨端资产配置驾驶舱（Web + 安卓 PWA）",
+  "scripts": {
+    "postinstall": "node scripts/ensure-prisma-client-dts.cjs",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "db:push": "prisma db push",
+    "db:seed": "prisma db seed"
+  },
+  "prisma": {
+    "seed": "tsx prisma/seed.ts"
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "2.0.117",
+    "@ai-sdk/google": "2.0.115",
+    "@ai-sdk/openai": "2.0.146",
+    "@prisma/client": "6.19.3",
+    "ai": "5.0.299",
+    "class-variance-authority": "0.7.1",
+    "clsx": "2.1.1",
+    "lucide-react": "0.475.0",
+    "next": "15.5.29",
+    "react": "19.1.10",
+    "react-dom": "19.1.10",
+    "recharts": "2.15.4",
+    "tailwind-merge": "2.6.0",
+    "zod": "3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.0",
+    "@types/react": "19.0.2",
+    "@types/react-dom": "19.0.2",
+    "@vitest/coverage-v8": "3.2.7",
+    "autoprefixer": "10.4.20",
+    "postcss": "8.4.49",
+    "prisma": "6.19.3",
+    "tailwindcss": "3.4.19",
+    "tailwindcss-animate": "1.0.7",
+    "tsx": "4.19.2",
+    "typescript": "5.9.3",
+    "vitest": "3.2.7"
+  }
+}
